@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cairo Logistics CLC - Freight, Import, Export & Clearance</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="#home" class="nav-logo">
+      <span class="brand-mark"><span class="c">C</span><span class="l">L</span><span class="c">C</span></span>
+      <span class="brand-name">Cairo Logistics</span>
+    </a>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="home" style="background-image: url('{{ url_for('static', filename='images/photos/hero-plane-port.jpg') }}');">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <h1 class="hero-title">Your Trusted<br/>Logistics Partner</h1>
+    <p class="hero-sub">Freight Forwarding &nbsp;|&nbsp; Import &nbsp;|&nbsp; Export &nbsp;|&nbsp; Customs Clearance</p>
+    <span class="rule"></span>
+    <p class="hero-caption">Cairo Logistics - Company Profile</p>
+  </div>
+  <span class="hero-badge-corner">2026 Premium Profile</span>
+  <span class="hero-page-num">01</span>
+</section>
+
+<!-- ===== CORPORATE SNAPSHOT ===== -->
+<section class="photo-section section" style="background-image: url('{{ url_for('static', filename='images/photos/port-sunset.jpg') }}');">
+  <div class="overlay-dark"></div>
+  <div class="container">
+    <span class="section-tag">Corporate Snapshot</span>
+    <span class="rule"></span>
+    <h2 class="section-title" style="color:#fff;">Egyptian freight forwarding, customs and logistics partner</h2>
+    <div class="snapshot-cards">
+      <div class="snapshot-card"><span class="stat-num">26+</span><span class="stat-label">Years in Market</span></div>
+      <div class="snapshot-card"><span class="stat-num">IATA</span><span class="stat-label">Certified Agent</span></div>
+      <div class="snapshot-card"><span class="stat-num">FIATA</span><span class="stat-label">Global Standard</span></div>
+    </div>
+    <p class="snapshot-note">Built for importers, exporters, overseas agents and companies that need dependable cargo movement across air, ocean, land and customs operations.</p>
+  </div>
+</section>
+
+<!-- ===== ABOUT / WHO WE ARE ===== -->
+<section class="split-panel on-light" id="about">
+  <div class="panel-content">
+    <span class="section-tag">Who We Are</span>
+    <span class="rule"></span>
+    <h2 class="section-title">We simplify <span class="green">freight movement</span></h2>
+    <p>CLC provides integrated freight forwarding, import/export support, customs brokerage, cargo management, warehousing, distribution, land transportation and cargo insurance services.</p>
+    <ul>
+      <li>&bull; Strong overseas agent network</li>
+      <li>&bull; Tracking and tracing from origin to destination</li>
+      <li>&bull; Experienced staff for documentation and operations</li>
+      <li>&bull; Technology-enabled service improvement</li>
+    </ul>
+    <p style="margin-top:18px;"><strong style="color:var(--orange-dark)">Based in Cairo, serving Egypt and beyond.</strong></p>
+    <a href="#services" class="btn btn-primary">Explore Services</a>
+  </div>
+  <div class="panel-photo" style="background-image: url('{{ url_for('static', filename='images/photos/office-docs.jpg') }}');"></div>
+</section>
+
+<!-- ===== VISION & MISSION ===== -->
+<section class="photo-section overlay-center section" id="vision" style="background-image: url('{{ url_for('static', filename='images/photos/world-network.jpg') }}');">
+  <div class="overlay-dark"></div>
+  <div class="container">
+    <span class="section-tag">Vision &amp; Mission</span>
+    <span class="rule"></span>
+    <h2 class="section-title" style="color:#fff;">A modern logistics partner with global reach</h2>
+    <div class="vision-grid">
+      <div class="vision-col">
+        <h3>Vision</h3>
+        <p>To be one of the region's most trusted logistics partners by delivering reliable, technology-supported and customer-focused freight solutions.</p>
+      </div>
+      <div class="vision-col">
+        <h3>Mission</h3>
+        <p>To simplify international trade through professional customs clearance, careful cargo handling and efficient air, ocean and land freight operations.</p>
+      </div>
+    </div>
+    <p class="vision-promise">Our promise: clear communication, compliant documents and on-time execution.</p>
+  </div>
+</section>
+
+<!-- ===== FULL-SERVICE LOGISTICS PORTFOLIO ===== -->
+<section class="split-panel reverse on-light">
+  <div class="panel-photo" style="background-image: url('{{ url_for('static', filename='images/photos/port-sunset.jpg') }}');"></div>
+  <div class="panel-content">
+    <span class="section-tag">Full-Service Logistics Portfolio</span>
+    <span class="rule"></span>
+    <h2 class="section-title">Integrated solutions from booking to delivery</h2>
+    <div class="overview-grid">
+      <div class="overview-item"><h4>Air Freight</h4><span>Express, consolidation, charters</span></div>
+      <div class="overview-item"><h4>Ocean Freight</h4><span>FCL/LCL, NVOCC and tracking</span></div>
+      <div class="overview-item"><h4>Customs Clearance</h4><span>Import/export clearance and brokerage</span></div>
+      <div class="overview-item"><h4>Cargo Management</h4><span>PO monitoring and documentation</span></div>
+      <div class="overview-item"><h4>Warehousing</h4><span>Bonded/non-bonded storage</span></div>
+      <div class="overview-item"><h4>Land Transport</h4><span>Inland and Gulf-area delivery</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVICES (DETAIL) — one full slide per service, matching the deck ===== -->
+<div id="services">
+
+  <!-- Air Freight -->
+  <section class="photo-section section" style="background-image: url('{{ url_for('static', filename='images/photos/air-freight.jpg') }}');">
+    <div class="overlay-dark"></div>
+    <div class="container">
+      <span class="section-tag">Air Freight</span>
+      <span class="rule"></span>
+      <h2 class="section-title" style="color:#fff;">Speed when time matters</h2>
+      <ul style="color:rgba(255,255,255,0.85); max-width:480px;">
+        <li>&bull; Door-to-Door / Airport-to-Airport</li>
+        <li>&bull; Consolidation and global charters</li>
+        <li>&bull; Back-to-Back and Foreign-to-Foreign</li>
+        <li>&bull; Direct and indirect flight booking</li>
+      </ul>
+      <div class="callout-box">Ideal for urgent shipments, critical components, high-value cargo and time-sensitive supply chains.</div>
+    </div>
+  </section>
+
+  <!-- Ocean Freight -->
+  <section class="photo-section section" style="background-image: url('{{ url_for('static', filename='images/photos/port-sunset.jpg') }}');">
+    <div class="overlay-dark"></div>
+    <span class="pill-badge">FCL / LCL</span>
+    <div class="container">
+      <span class="section-tag">Ocean Freight</span>
+      <span class="rule"></span>
+      <h2 class="section-title" style="color:#fff;">Reliable sea freight for import and export</h2>
+      <ul style="color:rgba(255,255,255,0.85); max-width:480px;">
+        <li>&bull; Export / Import cargo management</li>
+        <li>&bull; LCL / FCL consolidation</li>
+        <li>&bull; NVOCC container management</li>
+        <li>&bull; Shipment tracking and tracing</li>
+      </ul>
+      <p class="callout-italic">Ocean cargo solutions designed around volume, route and budget.</p>
+    </div>
+  </section>
+
+  <!-- Customs Clearance -->
+  <section class="photo-section section" style="background-image: url('{{ url_for('static', filename='images/photos/office-docs.jpg') }}');">
+    <div class="overlay-dark"></div>
+    <div class="container">
+      <span class="section-tag">Customs Clearance</span>
+      <span class="rule"></span>
+      <h2 class="section-title" style="color:#fff;">Clear documents. Smooth clearance.</h2>
+      <ul style="color:rgba(255,255,255,0.85); max-width:480px;">
+        <li>&bull; Export and import clearance</li>
+        <li>&bull; Ocean customs brokerage</li>
+        <li>&bull; Dangerous goods handling support</li>
+        <li>&bull; Stuffing and transportation coordination</li>
+      </ul>
+      <div class="callout-box">Customs work is not only paperwork — it is risk control, timing and careful coordination.</div>
+    </div>
+  </section>
+
+  <!-- Cargo Management -->
+  <section class="split-panel on-dark">
+    <div class="panel-content">
+      <span class="section-tag">Cargo Management</span>
+      <span class="rule"></span>
+      <h2 class="section-title" style="color:#fff;">From purchase order to manifest</h2>
+      <ul style="color:var(--text-muted);">
+        <li>&bull; Purchase order monitoring</li>
+        <li>&bull; Cargo consolidation</li>
+        <li>&bull; Container stuffing and manifest</li>
+        <li>&bull; Documents auditing and distribution</li>
+      </ul>
+      <p style="color:var(--text-muted); margin-top:16px;">CLC connects operations, documentation and communication so every shipment is traceable and organized.</p>
+    </div>
+    <div class="panel-photo" style="background-image: url('{{ url_for('static', filename='images/photos/office-docs.jpg') }}');"></div>
+  </section>
+
+  <!-- Warehouse & Distribution -->
+  <section class="photo-section section" style="background-image: url('{{ url_for('static', filename='images/photos/warehouse.jpg') }}');">
+    <div class="overlay-dark"></div>
+    <div class="container">
+      <span class="section-tag">Warehouse &amp; Distribution</span>
+      <span class="rule"></span>
+      <h2 class="section-title" style="color:#fff;">Secure cargo flow after arrival</h2>
+      <ul style="color:rgba(255,255,255,0.85); max-width:480px;">
+        <li>&bull; Bonded and non-bonded storage</li>
+        <li>&bull; Pick &amp; Pack / Repacking</li>
+        <li>&bull; Inventory management</li>
+        <li>&bull; Door delivery service</li>
+      </ul>
+      <div class="callout-box">Safe handling. Clear inventory. Timely distribution.</div>
+    </div>
+  </section>
+
+  <!-- Land Transportation -->
+  <section class="split-panel on-light">
+    <div class="panel-content">
+      <span class="section-tag">Land Transportation</span>
+      <span class="rule"></span>
+      <h2 class="section-title">The final mile matters</h2>
+      <ul>
+        <li>&bull; Inland truck transport</li>
+        <li>&bull; International road transport</li>
+        <li>&bull; Oversize and special loads</li>
+        <li>&bull; Express deliveries to Gulf Area</li>
+      </ul>
+      <p style="margin-top:16px;">Road transport connects ports, airports, warehouses and customer locations with practical scheduling and safe cargo handling.</p>
+    </div>
+    <div class="panel-photo" style="background-image: url('{{ url_for('static', filename='images/photos/hero-plane-port.jpg') }}');"></div>
+  </section>
+
+  <!-- Cargo Insurance -->
+  <section class="photo-section section" style="background-image: url('{{ url_for('static', filename='images/photos/warehouse.jpg') }}');">
+    <div class="overlay-dark"></div>
+    <div class="container">
+      <span class="section-tag">Cargo Insurance</span>
+      <span class="rule"></span>
+      <h2 class="section-title" style="color:#fff;">Risk protection across the route</h2>
+      <ul style="color:rgba(255,255,255,0.85); max-width:480px;">
+        <li>&bull; Ocean and air freight coverage</li>
+        <li>&bull; Inland truck coverage</li>
+        <li>&bull; All-risk warehouse-to-warehouse</li>
+        <li>&bull; Container insurance</li>
+      </ul>
+      <p class="callout-italic">Insurance support helps customers manage uncertainty in global movement, inland trucking and storage.</p>
+    </div>
+  </section>
+
+</div>
+
+<!-- ===== OPERATIONAL WORKFLOW ===== -->
+<section class="workflow section on-light">
+  <div class="container">
+    <span class="section-tag">Operational Workflow</span>
+    <span class="rule"></span>
+    <h2 class="section-title">How a shipment moves with CLC</h2>
+    <div class="workflow-track">
+      <span class="workflow-step alt">Inquiry</span>
+      <i class="fas fa-arrow-right workflow-arrow"></i>
+      <span class="workflow-step">Quotation</span>
+      <i class="fas fa-arrow-right workflow-arrow"></i>
+      <span class="workflow-step alt">Booking</span>
+      <i class="fas fa-arrow-right workflow-arrow"></i>
+      <span class="workflow-step">Documentation</span>
+      <i class="fas fa-arrow-right workflow-arrow"></i>
+      <span class="workflow-step alt">Customs</span>
+      <i class="fas fa-arrow-right workflow-arrow"></i>
+      <span class="workflow-step">Transport</span>
+      <i class="fas fa-arrow-right workflow-arrow"></i>
+      <span class="workflow-step alt">Delivery</span>
+    </div>
+    <p class="workflow-note">Each step is handled with active communication, documentation control and operational follow-through.</p>
+  </div>
+</section>
+
+<!-- ===== GLOBAL NETWORK ===== -->
+<section class="photo-section overlay-center section" style="background-image: url('{{ url_for('static', filename='images/photos/world-network.jpg') }}'); text-align:center;">
+  <div class="overlay-dark"></div>
+  <div class="container">
+    <div class="section-header" style="margin-left:auto; margin-right:auto;">
+      <span class="section-tag">Global Network</span>
+      <span class="rule" style="margin-left:auto; margin-right:auto;"></span>
+      <h2 class="section-title" style="color:#fff;">Connecting Egypt to the world</h2>
+    </div>
+    <p class="network-regions">Europe &nbsp;&bull;&nbsp; Middle East &nbsp;&bull;&nbsp; Africa &nbsp;&bull;&nbsp; Asia &nbsp;&bull;&nbsp; North America &nbsp;&bull;&nbsp; South America</p>
+    <span class="network-note">Overseas partner support for origin-to-destination visibility.</span>
+  </div>
+</section>
+
+<!-- ===== COMPLIANCE & DOCUMENTATION ===== -->
+<section class="split-panel on-light">
+  <div class="panel-content">
+    <span class="section-tag">Compliance &amp; Documentation</span>
+    <span class="rule"></span>
+    <h2 class="section-title">Documentation is a performance advantage</h2>
+    <ul class="compliance-list">
+      <li><i class="fas fa-check"></i> IATA / FIATA aligned practices</li>
+      <li><i class="fas fa-check"></i> Documentation auditing and distribution</li>
+      <li><i class="fas fa-check"></i> Tracking and tracing support</li>
+      <li><i class="fas fa-check"></i> Dangerous goods handling coordination</li>
+    </ul>
+    <p class="compliance-note">Built for compliant cross-border trade.</p>
+  </div>
+  <div class="panel-photo" style="background-image: url('{{ url_for('static', filename='images/photos/office-docs.jpg') }}');"></div>
+</section>
+
+<!-- ===== INDUSTRIES WE SERVE ===== -->
+<section class="photo-section section" style="background-image: url('{{ url_for('static', filename='images/photos/warehouse.jpg') }}');">
+  <div class="overlay-dark"></div>
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Industries We Serve</span>
+      <span class="rule"></span>
+      <h2 class="section-title" style="color:#fff;">Sector-focused handling for different shipment profiles</h2>
+    </div>
+    <div class="industries-grid">
+      <div class="industry-chip">Automotive</div>
+      <div class="industry-chip">Pharma &amp; Medical</div>
+      <div class="industry-chip">Food &amp; Beverage</div>
+      <div class="industry-chip">Electronics</div>
+      <div class="industry-chip">Chemicals</div>
+      <div class="industry-chip">Construction</div>
+      <div class="industry-chip">Textile</div>
+      <div class="industry-chip">FMCG</div>
+    </div>
+    <p class="industries-note">Every industry has different timing, documentation and handling priorities — CLC adapts the solution accordingly.</p>
+  </div>
+</section>
+
+<!-- ===== WHY CHOOSE CLC ===== -->
+<section class="why section on-light">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Why Choose CLC</span>
+      <span class="rule"></span>
+      <h2 class="section-title">Premium execution without complexity</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card"><h3>Fast Clearance</h3><p>Process-driven customs operations.</p></div>
+      <div class="why-card"><h3>Competitive Rates</h3><p>Balanced cost and service quality.</p></div>
+      <div class="why-card"><h3>24/7 Support</h3><p>Responsive communication, always on.</p></div>
+      <div class="why-card"><h3>Experienced Team</h3><p>Professional freight operations.</p></div>
+      <div class="why-card"><h3>Global Partners</h3><p>Worldwide agent network.</p></div>
+      <div class="why-card"><h3>Safe Handling</h3><p>Careful cargo movement, every time.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOR OVERSEAS AGENTS ===== -->
+<section class="photo-section overlay-center section" style="background-image: url('{{ url_for('static', filename='images/photos/world-network.jpg') }}');">
+  <div class="overlay-dark"></div>
+  <div class="container">
+    <span class="section-tag">For Overseas Agents</span>
+    <span class="rule"></span>
+    <h2 class="section-title" style="color:#fff;">Local expertise. International standards.</h2>
+    <ul class="agents-list" style="max-width:520px;">
+      <li><i class="fas fa-check"></i> Origin-to-destination shipment visibility</li>
+      <li><i class="fas fa-check"></i> Fast communication for quotations and updates</li>
+      <li><i class="fas fa-check"></i> Support for import/export requirements in Egypt</li>
+      <li><i class="fas fa-check"></i> Professional document and cargo coordination</li>
+    </ul>
+    <p class="callout-center">CLC helps overseas partners execute shipments into and out of Egypt with confidence.</p>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="split-panel on-light" id="contact">
+  <div class="panel-content">
+    <span class="section-tag">Contact Us</span>
+    <span class="rule"></span>
+    <h2 class="section-title">Start your next shipment with CLC</h2>
+    <div class="contact-info" style="margin-top:10px;">
+      <div class="contact-item">
+        <i class="fas fa-map-marker-alt"></i>
+        <div>
+          <h4>Head Office</h4>
+          <p>Building No. 9, El Sayed Zakaria St., 4th Floor<br/>Sheraton Heliopolis, Cairo, Egypt</p>
+        </div>
+      </div>
+      <div class="contact-item">
+        <i class="fas fa-envelope"></i>
+        <div>
+          <h4>Email</h4>
+          <p>ContactUs@cairologistics.net</p>
+        </div>
+      </div>
+      <div class="contact-item">
+        <i class="fas fa-phone-alt"></i>
+        <div>
+          <h4>Phone</h4>
+          <p>(+2) 22667664 - (+2) 01000921292 - (+2) 01220444801</p>
+        </div>
+      </div>
+    </div>
+    <form class="contact-form" id="contactForm" style="margin-top:10px;">
+      <input type="text" placeholder="Your Name" required/>
+      <input type="email" placeholder="Your Email" required/>
+      <input type="text" placeholder="Subject"/>
+      <textarea rows="4" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn btn-primary">Send Message <i class="fas fa-paper-plane"></i></button>
+    </form>
+  </div>
+  <div class="panel-photo" style="background-image: url('{{ url_for('static', filename='images/photos/hero-plane-port.jpg') }}');"></div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="footer-tagline photo-section" style="background-image: url('{{ url_for('static', filename='images/photos/port-sunset.jpg') }}');">
+    <div class="overlay-dark"></div>
+    <div class="container" style="position:relative; z-index:2;">
+      <h2>Moving Your Business Forward</h2>
+      <p>Freight &nbsp;|&nbsp; Import &nbsp;|&nbsp; Export &nbsp;|&nbsp; Customs Clearance</p>
+    </div>
+  </div>
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="brand-logo footer-logo">
+          <span class="brand-mark"><span class="c">C</span><span class="l">L</span><span class="c">C</span></span>
+          <span class="brand-name">Cairo Logistics</span>
+        </div>
+        <p>Cairo Logistics CLC — Your trusted partner for freight forwarding, import, export, and customs clearance in Egypt and beyond.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-services">
+        <h4>Services</h4>
+        <ul>
+          <li>Air Freight</li>
+          <li>Ocean Freight</li>
+          <li>Customs Clearance</li>
+          <li>Land Transportation</li>
+          <li>Cargo Insurance</li>
+          <li>Warehousing</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Procodia Company. All Rights Reserved.</p>
+      <p>Heliopolis, Cairo, Egypt</p>
+    </div>
+  </div>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
